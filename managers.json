@@ -1,14 +1,20 @@
 [
     {
-        "manager_id": 1, 
+        "manager_id": 1,
         "name": "Alice Johnson",
         "department": "Marketing",
         "email": "alice@company.com"
     },
     {
-       "manager_id": 2, 
+        "manager_id": 2,
         "name": "Bobby Smith",
         "department": "Sales",
-        "email": "bobby@company.com" 
+        "email": "bobby@company.com"
+    },
+    {
+        "manager_id": 3,
+        "name": "Marry Cooper",
+        "department": "Human Resources",
+        "email": "marry@company.com"
     }
 ]
